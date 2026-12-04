@@ -1,0 +1,395 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2026 | College Technical Festival</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #080d1b;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #10182b;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00d9ff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul a:hover {
+            color: #00d9ff;
+        }
+
+        .nav-btn {
+            background: #00d9ff;
+            color: #080d1b;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 570px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: radial-gradient(circle, #153b66, #080d1b 70%);
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00d9ff;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #bdc9dc;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .primary-btn,
+        .secondary-btn {
+            padding: 13px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .primary-btn {
+            background: #00d9ff;
+            color: #080d1b;
+        }
+
+        .secondary-btn {
+            border: 1px solid #00d9ff;
+            color: #00d9ff;
+        }
+
+        /* Sections */
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            text-align: center;
+            color: #aebbd0;
+            margin-bottom: 40px;
+        }
+
+        /* About */
+        .about {
+            background: #10182b;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            color: #bdc9dc;
+            line-height: 1.8;
+        }
+
+        /* Events */
+        .event-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .event-card {
+            background: #141f35;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #263b59;
+            transition: 0.3s;
+        }
+
+        .event-card:hover {
+            transform: translateY(-8px);
+            border-color: #00d9ff;
+        }
+
+        .event-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .event-card h3 {
+            color: #00d9ff;
+            margin-bottom: 12px;
+        }
+
+        .event-card p {
+            color: #bdc9dc;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .event-card a {
+            color: #00d9ff;
+            text-decoration: none;
+        }
+
+        /* Highlights */
+        .highlights {
+            background: #10182b;
+        }
+
+        .highlight-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .highlight-box {
+            background: #141f35;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .highlight-box h2 {
+            color: #00d9ff;
+            font-size: 35px;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+        }
+
+        .cta p {
+            color: #bdc9dc;
+            margin: 20px 0 30px;
+        }
+
+        /* Footer */
+        footer {
+            background: #10182b;
+            text-align: center;
+            padding: 25px;
+            color: #aebbd0;
+        }
+
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .buttons {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">TECHFEST 2026</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="login.html" class="nav-btn">Login / Register</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+
+        <h1>WELCOME TO <span>TECHFEST 2026</span></h1>
+
+        <p>
+            Explore innovation, technology and creativity.
+            Participate in exciting technical competitions,
+            showcase your skills and connect with brilliant minds.
+        </p>
+
+        <div class="buttons">
+            <a href="events.html" class="primary-btn">Explore Events</a>
+            <a href="register.html" class="secondary-btn">Register Now</a>
+        </div>
+
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+
+        <h2 class="section-title">About Our Tech Fest</h2>
+
+        <p>
+            College Tech Fest is a platform for students to demonstrate
+            their technical knowledge, creativity and problem-solving
+            abilities. From coding competitions to hackathons and
+            project exhibitions, our fest provides opportunities to
+            learn, innovate and collaborate.
+        </p>
+
+    </section>
+
+    <!-- Events Section -->
+    <section>
+
+        <h2 class="section-title">Explore Our Events</h2>
+
+        <p class="section-description">
+            Discover exciting opportunities and showcase your talent.
+        </p>
+
+        <div class="event-container">
+
+            <div class="event-card">
+                <div class="icon">💻</div>
+                <h3>Coding Competition</h3>
+                <p>Test your programming skills and solve challenging coding problems.</p>
+                <a href="events.html">Explore Event →</a>
+            </div>
+
+            <div class="event-card">
+                <div class="icon">🚀</div>
+                <h3>Hackathon</h3>
+                <p>Build innovative solutions and turn your ideas into real-world applications.</p>
+                <a href="events.html">Explore Event →</a>
+            </div>
+
+            <div class="event-card">
+                <div class="icon">🤖</div>
+                <h3>Robotics</h3>
+                <p>Explore automation, robotics and exciting engineering challenges.</p>
+                <a href="events.html">Explore Event →</a>
+            </div>
+
+            <div class="event-card">
+                <div class="icon">🧠</div>
+                <h3>Tech Quiz</h3>
+                <p>Challenge your technical knowledge and compete with other participants.</p>
+                <a href="events.html">Explore Event →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights">
+
+        <h2 class="section-title">Why Join TechFest?</h2>
+
+        <p class="section-description">
+            Learn, compete, collaborate and innovate.
+        </p>
+
+        <div class="highlight-container">
+
+            <div class="highlight-box">
+                <h2>01</h2>
+                <p>Technical Competitions</p>
+            </div>
+
+            <div class="highlight-box">
+                <h2>02</h2>
+                <p>Creative Innovation</p>
+            </div>
+
+            <div class="highlight-box">
+                <h2>03</h2>
+                <p>Team Collaboration</p>
+            </div>
+
+            <div class="highlight-box">
+                <h2>04</h2>
+                <p>Learning Opportunities</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta">
+
+        <h2 class="section-title">Ready to Showcase Your Talent?</h2>
+
+        <p>Join us and become a part of an exciting technical experience.</p>
+
+        <a href="register.html" class="primary-btn">Get Started</a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 College Tech Fest. All Rights Reserved.</p>
+        <p>Designed and Developed by the Project Team.</p>
+    </footer>
+
+</body>
+</html>
+```
